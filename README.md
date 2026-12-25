@@ -59,4 +59,4 @@ Landing · Login · Register · Forgot / Reset password · Verify email · Onboa
 
 Microphone access requires HTTPS, which Vercel provides (`localhost` is also allowed during development).
 
-A Docker image is also available (`Dockerfile`, nginx), and it is used by the workspace's `docker-compose.yml`.
+A Docker image is also available (`Dockerfile`, nginx), and it is used by the full-stack `docker-compose.yml` in [VOXMentorAPI](https://github.com/yusbash03/VOXMentorAPI#full-stack-with-docker-compose).
